@@ -1,0 +1,132 @@
+{
+	"BUILD_DIR" : "/data/data/com.termux/files/home/PrismLauncher/tests/MetaComponentParse_autogen",
+	"CMAKE_BINARY_DIR" : "/data/data/com.termux/files/home/PrismLauncher",
+	"CMAKE_CURRENT_BINARY_DIR" : "/data/data/com.termux/files/home/PrismLauncher/tests",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/data/data/com.termux/files/home/PrismLauncher/tests",
+	"CMAKE_EXECUTABLE" : "/data/data/com.termux/files/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : [ "/data/data/com.termux/files/home/PrismLauncher/tests/CMakeLists.txt" ],
+	"CMAKE_SOURCE_DIR" : "/data/data/com.termux/files/home/PrismLauncher",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/data/data/com.termux/files/home/PrismLauncher/tests/MetaComponentParse_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "MetaComponentParse_autogen/timestamp",
+	"HEADERS" : [],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/data/data/com.termux/files/home/PrismLauncher/tests/MetaComponentParse_autogen/include",
+	"MOC_COMPILATION_FILE" : "/data/data/com.termux/files/home/PrismLauncher/tests/MetaComponentParse_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"CMARK_STATIC_DEFINE",
+		"LAUNCHER_APPLICATION",
+		"QT_CONCURRENT_LIB",
+		"QT_CORE_LIB",
+		"QT_DBUS_LIB",
+		"QT_FORCE_ASSERTS",
+		"QT_GUI_LIB",
+		"QT_NETWORKAUTH_LIB",
+		"QT_NETWORK_LIB",
+		"QT_NO_DEBUG",
+		"QT_OPENGL_LIB",
+		"QT_TESTCASE_BUILDDIR=\"/data/data/com.termux/files/home/PrismLauncher/tests\"",
+		"QT_TESTCASE_SOURCEDIR=\"/data/data/com.termux/files/home/PrismLauncher/tests\"",
+		"QT_TESTLIB_LIB",
+		"QT_WIDGETS_LIB",
+		"QT_XML_LIB"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/data/data/com.termux/files/home/PrismLauncher/tests",
+		"/data/data/com.termux/files/home/PrismLauncher/launcher",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/murmur2",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/murmur2/src",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/libnbtplusplus/include",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/libnbtplusplus",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/include",
+		"/data/data/com.termux/files/home/PrismLauncher/buildconfig",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/LocalPeer/include",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/rainbow/include",
+		"/data/data/com.termux/files/usr/include/qt6/QtCore",
+		"/data/data/com.termux/files/usr/include/qt6",
+		"/data/data/com.termux/files/usr/lib/qt6/mkspecs/linux-clang",
+		"/data/data/com.termux/files/usr/include/qt6/QtWidgets",
+		"/data/data/com.termux/files/usr/include/qt6/QtGui",
+		"/data/data/com.termux/files/usr/include/qt6/QtXml",
+		"/data/data/com.termux/files/usr/include/qt6/QtNetwork",
+		"/data/data/com.termux/files/usr/include/qt6/QtConcurrent",
+		"/data/data/com.termux/files/usr/include/qt6/QtNetworkAuth",
+		"/data/data/com.termux/files/usr/include/qt6/QtOpenGL",
+		"/data/data/com.termux/files/usr/include/qt6/QtDBus",
+		"/data/data/com.termux/files/usr/include/qt6/QtTest",
+		"/data/data/com.termux/files/usr/include",
+		"/data/data/com.termux/files/usr/include/c++/v1",
+		"/data/data/com.termux/files/usr/lib/clang/21/include",
+		"/data/data/com.termux/files/usr/include/aarch64-linux-android"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/data/data/com.termux/files/usr/bin/c++",
+		"-std=gnu++20",
+		"-w",
+		"-dM",
+		"-E",
+		"/data/data/com.termux/files/usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/data/data/com.termux/files/home/PrismLauncher/tests/MetaComponentParse_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : 
+	[
+		"/data/data/com.termux/files/home/PrismLauncher/tests/DataPackParse_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/FileSystem_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/GZip_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/GradleSpecifier_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/INIFile_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/Index_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/JavaVersion_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/Library_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/MojangVersionFormat_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/Packwiz_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/ParseUtils_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/ResourceFolderModel_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/ResourcePackParse_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/ShaderPackParse_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/Task_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/TexturePackParse_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/Version_autogen/mocs_compilation.cpp",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/WorldSaveParse_autogen/mocs_compilation.cpp"
+	],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 8,
+	"PARSE_CACHE_FILE" : "/data/data/com.termux/files/home/PrismLauncher/tests/CMakeFiles/MetaComponentParse_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/data/data/com.termux/files/usr/lib/qt6/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 10,
+	"SETTINGS_FILE" : "/data/data/com.termux/files/home/PrismLauncher/tests/CMakeFiles/MetaComponentParse_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/data/data/com.termux/files/home/PrismLauncher/tests/MetaComponentParse_test.cpp",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

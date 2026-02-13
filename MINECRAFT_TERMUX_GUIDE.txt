@@ -1,0 +1,41 @@
+# Minecraft (Prism Launcher) on Termux Compatibility Guide
+
+This guide explains how to run Minecraft 1.20.1+ on Termux using the glibc-repo and a native Prism Launcher build.
+
+## 1. Prerequisites
+Ensure you have the following installed in Termux:
+- glibc-repo
+- glibc-runner (grun)
+- mesa-glibc (for OpenGL support)
+- A build of Prism Launcher compiled for Termux (Bionic)
+
+## 2. Java Environment (GLIBC Compatible)
+Minecraft requires a Java version compiled for GLIBC (Linux Desktop), not the native Termux/Android one.
+We use Eclipse Temurin JDK 17 for Linux aarch64.
+
+- Location: ~/java_glibc/jdk-17.0.14+7
+
+## 3. Compatibility Wrapper Script
+Prism Launcher must call the Java binary through the 'grun' (glibc-runner) and with specific Mesa environment variables.
+
+File: ~/java_glibc/java_wrapper.sh
+Content:
+--------------------------------------------------
+#!/bin/bash
+export DISPLAY=:0
+export LIBGL_ALWAYS_SOFTWARE=1
+export GALLIUM_DRIVER=llvmpipe
+export MESA_GLX_FORCE_ALPHA_BITS=8
+export LIBGL_DRI3_DISABLE=1
+export MESA_GL_VERSION_OVERRIDE=3.3
+export MESA_GLSL_VERSION_OVERRIDE=330
+grun /data/data/com.termux/files/home/java_glibc/jdk-17.0.14+7/bin/java "$@"
+--------------------------------------------------
+
+## 4. Prism Launcher Configuration
+1. Go to Settings -> Java.
+2. Set 'Java path' to: /data/data/com.termux/files/home/java_glibc/java_wrapper.sh
+
+## 5. X11 Server Requirements
+- Recommended: Termux-X11 app.
+- Ensure DISPLAY is set (usually :0).

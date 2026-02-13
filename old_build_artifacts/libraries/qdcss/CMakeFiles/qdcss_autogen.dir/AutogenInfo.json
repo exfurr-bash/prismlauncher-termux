@@ -1,0 +1,135 @@
+{
+	"BUILD_DIR" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/qdcss_autogen",
+	"CMAKE_BINARY_DIR" : "/data/data/com.termux/files/home/PrismLauncher",
+	"CMAKE_CURRENT_BINARY_DIR" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss",
+	"CMAKE_EXECUTABLE" : "/data/data/com.termux/files/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/CMakeLists.txt",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/Qt6ConfigVersion.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/Qt6Config.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicCMakeHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/Qt6ConfigExtras.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtInstallPaths.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/Qt6Targets.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/Qt6VersionlessAliasTargets.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtFeature.cmake",
+		"/data/data/com.termux/files/usr/share/cmake-4.2/Modules/CheckCXXCompilerFlag.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtFeatureCommon.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicAndroidHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicAppleHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicCMakeHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicExternalProjectHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicFinalizerHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicFindPackageHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicGitHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicPluginHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicPluginHelpers_v2.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomAttributionHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomCommonGenerationHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomCpeHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomCycloneDXHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomDocumentNamespaceHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomDepHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomFileHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomGenerationHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomGenerationCycloneDXHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomLicenseHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomOpsHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomPurlHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomPythonHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomQtEntityHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicSbomSystemDepHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicTargetHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicTestHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicToolHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake",
+		"/data/data/com.termux/files/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake",
+		"/data/data/com.termux/files/usr/lib/cmake/Qt6/Qt6Dependencies.cmake"
+	],
+	"CMAKE_SOURCE_DIR" : "/data/data/com.termux/files/home/PrismLauncher",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/qdcss_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "qdcss_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/include/qdcss.h",
+			"Mu",
+			"6YEA5652QU/moc_qdcss.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/qdcss_autogen/include",
+	"MOC_COMPILATION_FILE" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/qdcss_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : [ "QT_CORE_LIB", "QT_NO_DEBUG" ],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/include",
+		"/data/data/com.termux/files/usr/include/qt6/QtCore",
+		"/data/data/com.termux/files/usr/include/qt6",
+		"/data/data/com.termux/files/usr/lib/qt6/mkspecs/linux-clang",
+		"/data/data/com.termux/files/usr/include/c++/v1",
+		"/data/data/com.termux/files/usr/lib/clang/21/include",
+		"/data/data/com.termux/files/usr/include/aarch64-linux-android",
+		"/data/data/com.termux/files/usr/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/data/data/com.termux/files/usr/bin/c++",
+		"-std=gnu++20",
+		"-w",
+		"-dM",
+		"-E",
+		"/data/data/com.termux/files/usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/qdcss_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 8,
+	"PARSE_CACHE_FILE" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/CMakeFiles/qdcss_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/data/data/com.termux/files/usr/lib/qt6/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 10,
+	"SETTINGS_FILE" : "/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/CMakeFiles/qdcss_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/src/qdcss.cpp",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

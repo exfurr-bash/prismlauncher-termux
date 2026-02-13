@@ -1,0 +1,2 @@
+/data/data/com.termux/files/usr/bin/llvm-ar qc libBuildConfig.a CMakeFiles/BuildConfig.dir/BuildConfig_autogen/mocs_compilation.cpp.o CMakeFiles/BuildConfig.dir/BuildConfig.cpp.o
+/data/data/com.termux/files/usr/bin/llvm-ranlib libBuildConfig.a

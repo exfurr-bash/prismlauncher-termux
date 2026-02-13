@@ -1,0 +1,2 @@
+/data/data/com.termux/files/usr/bin/llvm-ar qc libqdcss.a CMakeFiles/qdcss.dir/qdcss_autogen/mocs_compilation.cpp.o CMakeFiles/qdcss.dir/src/qdcss.cpp.o
+/data/data/com.termux/files/usr/bin/llvm-ranlib libqdcss.a

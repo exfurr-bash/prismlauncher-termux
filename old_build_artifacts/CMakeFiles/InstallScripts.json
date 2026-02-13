@@ -1,0 +1,18 @@
+{
+	"InstallScripts" : 
+	[
+		"/data/data/com.termux/files/home/PrismLauncher/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/program_info/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/libnbtplusplus/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/launcher/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/javacheck/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/rainbow/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/LocalPeer/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/murmur2/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/libraries/qdcss/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/buildconfig/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/tests/cmake_install.cmake",
+		"/data/data/com.termux/files/home/PrismLauncher/launcher/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

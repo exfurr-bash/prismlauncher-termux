@@ -1,0 +1,2 @@
+/data/data/com.termux/files/usr/bin/llvm-ar qc libLauncher_rainbow.a CMakeFiles/Launcher_rainbow.dir/Launcher_rainbow_autogen/mocs_compilation.cpp.o CMakeFiles/Launcher_rainbow.dir/src/rainbow.cpp.o
+/data/data/com.termux/files/usr/bin/llvm-ranlib libLauncher_rainbow.a

@@ -131,7 +131,9 @@
 #ifdef Q_OS_LINUX
 #include <dlfcn.h>
 #include "MangoHud.h"
+#ifdef HAS_GAMEMODE
 #include "gamemode_client.h"
+#endif
 #endif
 
 #if defined(Q_OS_LINUX)
@@ -1829,8 +1831,10 @@ void Application::updateCapabilities()
         m_capabilities |= SupportsFlame;
 
 #ifdef Q_OS_LINUX
+#ifdef HAS_GAMEMODE
     if (gamemode_query_status() >= 0)
         m_capabilities |= SupportsGameMode;
+#endif
 
     if (!MangoHud::getLibraryString().isEmpty())
         m_capabilities |= SupportsMangoHud;

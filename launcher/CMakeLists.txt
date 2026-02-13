@@ -1373,10 +1373,11 @@ else()
     target_link_libraries(Launcher_logic LibArchive::LibArchive)
 endif()
 
-if (CMAKE_SYSTEM_NAME STREQUAL "Linux")
+if (gamemode_FOUND)
     target_link_libraries(Launcher_logic
-        gamemode
+        PkgConfig::gamemode
     )
+    target_compile_definitions(Launcher_logic PRIVATE HAS_GAMEMODE)
 endif()
 
 target_link_libraries(Launcher_logic
@@ -1445,8 +1446,8 @@ if(DEFINED Launcher_APP_BINARY_DEFS)
     target_compile_definitions(Launcher_logic PRIVATE ${Launcher_APP_BINARY_DEFS})
 endif()
 
+message(STATUS "System name is: ${CMAKE_SYSTEM_NAME}")
 install(TARGETS ${Launcher_Name}
-    RUNTIME_DEPENDENCY_SET LAUNCHER_DEPENDENCY_SET
     BUNDLE DESTINATION "." COMPONENT Runtime
     LIBRARY DESTINATION ${LIBRARY_DEST_DIR} COMPONENT Runtime
     RUNTIME DESTINATION ${BINARY_DEST_DIR} COMPONENT Runtime

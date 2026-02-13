@@ -1,0 +1,115 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index b3b051001..6c6bbbca8 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -303,7 +303,7 @@ find_package(cmark REQUIRED)
+ 
+ if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+     find_package(PkgConfig REQUIRED)
+-    pkg_check_modules(gamemode REQUIRED IMPORTED_TARGET gamemode)
++    pkg_check_modules(gamemode IMPORTED_TARGET gamemode)
+ endif()
+ 
+ # Find libqrencode
+diff --git a/launcher/Application.cpp b/launcher/Application.cpp
+index ac5cd8f4f..aae840b49 100644
+--- a/launcher/Application.cpp
++++ b/launcher/Application.cpp
+@@ -131,8 +131,10 @@
+ #ifdef Q_OS_LINUX
+ #include <dlfcn.h>
+ #include "MangoHud.h"
++#ifdef HAS_GAMEMODE
+ #include "gamemode_client.h"
+ #endif
++#endif
+ 
+ #if defined(Q_OS_LINUX)
+ #include <sys/statvfs.h>
+@@ -1829,8 +1831,10 @@ void Application::updateCapabilities()
+         m_capabilities |= SupportsFlame;
+ 
+ #ifdef Q_OS_LINUX
++#ifdef HAS_GAMEMODE
+     if (gamemode_query_status() >= 0)
+         m_capabilities |= SupportsGameMode;
++#endif
+ 
+     if (!MangoHud::getLibraryString().isEmpty())
+         m_capabilities |= SupportsMangoHud;
+diff --git a/launcher/CMakeLists.txt b/launcher/CMakeLists.txt
+index 837ff7234..e0e00ebc1 100644
+--- a/launcher/CMakeLists.txt
++++ b/launcher/CMakeLists.txt
+@@ -1373,10 +1373,11 @@ else()
+     target_link_libraries(Launcher_logic LibArchive::LibArchive)
+ endif()
+ 
+-if (CMAKE_SYSTEM_NAME STREQUAL "Linux")
++if (gamemode_FOUND)
+     target_link_libraries(Launcher_logic
+-        gamemode
++        PkgConfig::gamemode
+     )
++    target_compile_definitions(Launcher_logic PRIVATE HAS_GAMEMODE)
+ endif()
+ 
+ target_link_libraries(Launcher_logic
+@@ -1445,8 +1446,8 @@ if(DEFINED Launcher_APP_BINARY_DEFS)
+     target_compile_definitions(Launcher_logic PRIVATE ${Launcher_APP_BINARY_DEFS})
+ endif()
+ 
++message(STATUS "System name is: ${CMAKE_SYSTEM_NAME}")
+ install(TARGETS ${Launcher_Name}
+-    RUNTIME_DEPENDENCY_SET LAUNCHER_DEPENDENCY_SET
+     BUNDLE DESTINATION "." COMPONENT Runtime
+     LIBRARY DESTINATION ${LIBRARY_DEST_DIR} COMPONENT Runtime
+     RUNTIME DESTINATION ${BINARY_DEST_DIR} COMPONENT Runtime
+diff --git a/launcher/minecraft/launch/LauncherPartLaunch.cpp b/launcher/minecraft/launch/LauncherPartLaunch.cpp
+index d966287af..4405fae05 100644
+--- a/launcher/minecraft/launch/LauncherPartLaunch.cpp
++++ b/launcher/minecraft/launch/LauncherPartLaunch.cpp
+@@ -44,7 +44,7 @@
+ #include "launch/LaunchTask.h"
+ #include "minecraft/MinecraftInstance.h"
+ 
+-#ifdef Q_OS_LINUX
++#ifdef HAS_GAMEMODE
+ #include "gamemode_client.h"
+ #endif
+ 
+@@ -149,7 +149,7 @@ void LauncherPartLaunch::executeTask()
+         m_process.start(javaPath, args);
+     }
+ 
+-#ifdef Q_OS_LINUX
++#ifdef HAS_GAMEMODE
+     if (instance->settings()->get("EnableFeralGamemode").toBool() && APPLICATION->capabilities() & Application::SupportsGameMode) {
+         auto pid = m_process.processId();
+         if (pid) {
+diff --git a/libraries/javacheck/CMakeLists.txt b/libraries/javacheck/CMakeLists.txt
+index b9bcb121a..a98b503b4 100644
+--- a/libraries/javacheck/CMakeLists.txt
++++ b/libraries/javacheck/CMakeLists.txt
+@@ -4,7 +4,7 @@ find_package(Java 1.7 REQUIRED COMPONENTS Development)
+ 
+ include(UseJava)
+ set(CMAKE_JAVA_JAR_ENTRY_POINT JavaCheck)
+-set(CMAKE_JAVA_COMPILE_FLAGS -target 7 -source 7 -Xlint:deprecation -Xlint:unchecked)
++set(CMAKE_JAVA_COMPILE_FLAGS -target 8 -source 8 -Xlint:deprecation -Xlint:unchecked)
+ 
+ set(SRC
+     JavaCheck.java
+diff --git a/libraries/launcher/CMakeLists.txt b/libraries/launcher/CMakeLists.txt
+index dfc4ebb32..5cb999958 100644
+--- a/libraries/launcher/CMakeLists.txt
++++ b/libraries/launcher/CMakeLists.txt
+@@ -4,7 +4,7 @@ find_package(Java 1.7 REQUIRED COMPONENTS Development)
+ 
+ include(UseJava)
+ set(CMAKE_JAVA_JAR_ENTRY_POINT org.prismlauncher.EntryPoint)
+-set(CMAKE_JAVA_COMPILE_FLAGS -target 7 -source 7)
++set(CMAKE_JAVA_COMPILE_FLAGS -target 8 -source 8)
+ 
+ set(SRC
+     org/prismlauncher/EntryPoint.java
